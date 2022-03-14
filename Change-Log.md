@@ -1,4 +1,3 @@
-# Change Log
 ## [1.1.0] 2022-02-27
 Implemented a bunch of new features.
 ### Added
