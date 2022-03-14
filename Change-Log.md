@@ -4,6 +4,7 @@ Implemented a bunch of new features.
 - Added drag assignment functionality
 - Added "you are not any classes, add one now!" arrow
 - Added ability to edit classes
+- Started tracking changes in change log.
 ### Changed
 - Start week from monday
 ### Fixed
